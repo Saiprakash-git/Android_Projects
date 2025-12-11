@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+
+    tools:context=".admin.Header_Bill_Activity">
+
+    <include layout="@layout/toolbar_layout"/>
+    <TextView
+        android:id="@+id/textview99"
+        android:text="HEADER"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:textAlignment="center"
+        android:textSize="@dimen/_30sdp"
+        android:textColor="@color/uicolor_dark"
+        android:textStyle="bold"
+        />
+
+ <LinearLayout
+     android:layout_width="match_parent"
+     android:layout_height="wrap_content"
+    android:gravity="center"
+     android:orientation="vertical"
+     >
+        <com.google.android.material.textfield.TextInputLayout
+         android:id="@+id/textInputLayout55"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/_100sdp"
+            android:gravity="center"
+            android:hint="ENTER HEADER"
+            android:layout_marginBottom="@dimen/_20sdp"
+            app:counterEnabled="true"
+            app:counterMaxLength="32"
+         >
+
+         <EditText
+             android:id="@+id/h_Text"
+             android:layout_width="match_parent"
+             android:layout_height="@dimen/_50sdp"
+             android:textSize="@dimen/_14sdp"
+             android:layout_margin="@dimen/_10sdp"
+             android:inputType="text" />
+     </com.google.android.material.textfield.TextInputLayout>
+
+     <LinearLayout
+         android:gravity="center"
+         android:layout_width="match_parent"
+         android:layout_height="wrap_content"
+         android:layout_margin="@dimen/_10sdp"
+         android:orientation="vertical">
+         <Button
+             android:id="@+id/headadd"
+             android:text="ADD LINE"
+             android:layout_width="@dimen/_230sdp"
+             android:layout_height="@dimen/_55sdp"
+             android:layout_margin="@dimen/_5sdp"
+             android:backgroundTint="@color/uicolor_dark"
+             android:textSize="@dimen/_14sdp"
+             android:textStyle="bold"
+             app:cornerRadius="50dp"
+             />
+
+
+         <Button
+             android:id="@+id/preview2"
+             android:text="PREVIEW"
+             android:layout_width="@dimen/_230sdp"
+             android:layout_height="@dimen/_55sdp"
+             android:layout_margin="@dimen/_5sdp"
+             android:backgroundTint="@color/uicolor_dark"
+             android:textSize="@dimen/_14sdp"
+             android:textStyle="bold"
+             app:cornerRadius="50dp"
+             />
+         <Button
+             android:id="@+id/headsave"
+             android:layout_gravity="center"
+             android:text="SAVE"
+             android:layout_width="@dimen/_230sdp"
+             android:layout_height="@dimen/_55sdp"
+             android:layout_margin="@dimen/_5sdp"
+             android:backgroundTint="@color/uicolor_dark"
+             android:textSize="@dimen/_14sdp"
+             android:textStyle="bold"
+             app:cornerRadius="50dp"
+             />
+     </LinearLayout>
+ </LinearLayout>
+
+</LinearLayout>

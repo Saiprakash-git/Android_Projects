@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.BLUETOOTH" />
+    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
+    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+    <uses-permission android:name="android.permission.BLUETOOTH_SCAN" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.CableBilling"
+        tools:targetApi="31">
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.selectPrintOption"
+            android:exported="false" />
+        <activity
+            android:name=".admin.Footer_Bill_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.Header_Bill_Activity"
+            android:exported="false" />
+        <activity
+            android:name=".customer.CustomerDetailsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".customer.CustomerListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".print.Test"
+            android:exported="false" />
+        <activity
+            android:name=".customer.UpdateCustomer"
+            android:exported="false" />
+        <activity
+            android:name=".admin.PackageManager"
+            android:exported="false" />
+        <activity
+            android:name=".admin.PackageListAcitivity"
+            android:exported="false" />
+        <activity
+            android:name=".user.BillingDetailsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.BranchCodeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".user.UserPasswordChangeActivity"
+            android:exported="false"
+            android:label="@string/title_activity_user_password_change"
+            android:theme="@style/Theme.CableBilling" />
+        <activity
+            android:name=".user.UserDeleteActivity"
+            android:exported="false" />
+        <activity
+            android:name=".user.UserListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".customer.CreateCustomerActivity"
+            android:exported="false" />
+        <activity
+            android:name=".user.CustomerManagerActivity"
+            android:exported="false" />
+        <activity
+            android:name=".SplashScreenActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity
+            android:name=".admin.DeleteAdminActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.AdminChangePasswordActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.ListAdminActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.CreateAdminActivity"
+            android:exported="false" />
+        <activity
+            android:name=".user.CreateUserActivity"
+            android:exported="false" />
+        <activity
+            android:name=".user.UserManagerActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.AdminManagerActivity"
+            android:exported="false" />
+        <activity
+            android:name=".user.DueListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".user.ReprintActivity"
+            android:exported="false" />
+        <activity
+            android:name=".user.ReportActivity"
+            android:exported="false" />
+        <activity
+            android:name=".user.BillingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".user.UserMainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.MachineInfoActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.SetPhoneNumberActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.SettingsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.DeleteFilesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.UploadDownloadActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.AdminMainActivity"
+            android:exported="false" />
+        <activity
+            android:name=".user.UserLoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.AdminLoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+        <activity android:name=".admin.Add_Package_Activity" />
+    </application>
+
+</manifest>

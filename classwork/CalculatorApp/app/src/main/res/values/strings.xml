@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Calculator-App</string>
+    <string name="mul">mul</string>
+    <string name="sub">Sub</string>
+</resources>

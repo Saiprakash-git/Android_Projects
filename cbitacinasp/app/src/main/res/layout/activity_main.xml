@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white"
+    android:padding="10dp">
+
+    <!-- Headbar/Toolbar -->
+
+
+    <!-- WebView -->
+    <WebView
+        android:id="@+id/webview"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- Bottom Bar with Roll Number and ERP Button -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_gravity="bottom"
+        android:background="@android:color/white"
+        android:padding="10dp"
+        android:gravity="center_vertical">
+
+        <!-- Roll Number Section -->
+        <TextView
+            android:id="@+id/roll_number"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Roll Number: 1234567890"
+            android:textSize="14sp"
+            android:textColor="@android:color/darker_gray"
+            android:layout_weight="1"
+            android:gravity="start"
+            android:paddingEnd="10dp" />
+        <Button
+            android:id="@+id/cbit_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Go to cbit.ac.in"
+            android:backgroundTint="?attr/colorPrimary"
+            android:textColor="@android:color/white" />
+        <!-- Button to Go to ERP -->
+        <Button
+            android:id="@+id/erp_button"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Go to ERP"
+            android:backgroundTint="?attr/colorPrimary"
+            android:textColor="@android:color/white" />
+    </LinearLayout>
+</LinearLayout>

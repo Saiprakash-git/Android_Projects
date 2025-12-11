@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".SplashScreenActivity">
+
+    <LinearLayout
+        android:id="@+id/linearLayout3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.1">
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="3"
+            tools:ignore="UselessParent">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/_5sdp"
+                android:text="@string/device_id1"
+                android:textSize="@dimen/_14sdp"
+                android:textStyle="bold"
+                tools:ignore="TextSizeCheck" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/_5sdp"
+                android:text="@string/colon"
+                android:textSize="@dimen/_15sdp"
+                android:textStyle="bold"
+                tools:ignore="TextSizeCheck" />
+
+            <EditText
+                android:id="@+id/deviceID"
+                android:layout_width="@dimen/_140sdp"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/_5sdp"
+                android:hint="@string/device_id"
+                android:inputType="number"
+                android:minHeight="48dp"
+                android:textAlignment="center"
+                android:textColorHint="#8D6E63"
+                android:textCursorDrawable="@color/black"
+                android:textSize="@dimen/_14sdp"
+                tools:ignore="TextSizeCheck,VisualLintTextFieldSize"
+                android:autofillHints="" />
+
+
+            <TextView
+                android:id="@+id/textView20"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/_5sdp"
+                android:text="@string/agent_name1"
+                android:textSize="@dimen/_14sdp"
+                android:textStyle="bold"
+                tools:ignore="TextSizeCheck" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/_5sdp"
+                android:text="@string/colon"
+                android:textSize="@dimen/_15sdp"
+                android:textStyle="bold"
+                tools:ignore="TextSizeCheck" />
+
+
+            <EditText
+                android:id="@+id/agentName"
+                android:layout_width="@dimen/_140sdp"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/_5sdp"
+                android:autofillHints=""
+                android:hint="@string/agent_name"
+                android:inputType="text"
+                android:minHeight="48dp"
+                android:textAlignment="center"
+                android:textColorHint="#8D6E63"
+                android:textCursorDrawable="@color/black"
+                android:textSize="@dimen/_14sdp"
+                tools:ignore="TextSizeCheck,VisualLintTextFieldSize" />
+
+            <TextView
+                android:id="@+id/textView21"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/_5sdp"
+                android:text="@string/agent_numbertext"
+                android:textSize="@dimen/_14sdp"
+                android:textStyle="bold"
+                tools:ignore="TextSizeCheck" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/_5sdp"
+                android:text="@string/colon"
+                android:textSize="@dimen/_15sdp"
+                android:textStyle="bold"
+                tools:ignore="TextSizeCheck" />
+
+            <EditText
+                android:id="@+id/agentNumber"
+                android:layout_width="@dimen/_140sdp"
+                android:layout_height="wrap_content"
+                android:layout_margin="@dimen/_5sdp"
+                android:autofillHints=""
+                android:hint="@string/agent_number"
+                android:inputType="phone"
+                android:minHeight="48dp"
+                android:textAlignment="center"
+                android:textColorHint="#8D6E63"
+                android:textCursorDrawable="@color/black"
+                android:textSize="@dimen/_14sdp"
+                tools:ignore="TextSizeCheck,VisualLintTextFieldSize" />
+        </GridLayout>
+
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/start"
+        android:layout_width="@dimen/_130sdp"
+        android:layout_height="@dimen/_50sdp"
+        android:text="@string/start"
+        android:textColor="@color/white"
+        android:textSize="@dimen/_14sdp"
+        android:textStyle="bold"
+        app:cornerRadius="@dimen/_10sdp"
+        app:icon="@drawable/back"
+        app:iconGravity="end"
+        app:iconSize="@dimen/_25sdp"
+        app:iconTint="@color/white"
+        android:backgroundTint="@color/uicolor_dark"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.9"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/linearLayout3"
+        app:layout_constraintVertical_bias="0.9"
+        tools:ignore="TextSizeCheck,VisualLintButtonSize,TextContrastCheck" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

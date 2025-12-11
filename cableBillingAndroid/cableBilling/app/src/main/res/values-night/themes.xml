@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.CableBilling" parent="Theme.Material3.Light.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">@color/uicolor</item>
+        <item name="colorPrimaryDark">@color/uicolor_dark</item>
+        <item name="android:colorAccent">@color/uicolor</item>
+    </style>
+
+    <style name="Theme.CableBilling" parent="Base.Theme.CableBilling" />
+</resources>

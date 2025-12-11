@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">CheckBox</string>
+    <string name="java">Java</string>
+    <string name="python">python</string>
+    <string name="net">.Net</string>
+    <string name="CourseContent" />
+</resources>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="CustomAlertDialog" parent="Theme.Material3.Light.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/package_layout</item>
+    </style>
+    <style name="Dialogbox_border" parent="Theme.Material3.Light.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/dialogbox_border</item>
+        <item name="colorPrimary">@color/uicolor</item>
+        <item name="colorPrimaryDark">@color/uicolor_dark</item>
+        <item name="android:colorAccent">@color/uicolor</item>
+    </style>
+</resources>

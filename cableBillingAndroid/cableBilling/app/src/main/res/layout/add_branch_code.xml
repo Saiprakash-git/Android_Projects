@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="@dimen/_280sdp"
+    android:layout_height="@dimen/_290sdp"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:gravity="center"
+    >
+<com.google.android.material.textfield.TextInputLayout
+    android:layout_width="@dimen/_230sdp"
+    android:layout_height="@dimen/_55sdp"
+    android:layout_margin="@dimen/_15sdp"
+    app:boxCornerRadiusBottomEnd="50dp"
+    app:boxCornerRadiusBottomStart="50dp"
+    app:boxCornerRadiusTopEnd="50dp"
+    app:boxCornerRadiusTopStart="50dp"
+    android:hint="BRANCH CODE">
+    <EditText
+        android:id="@+id/branchCodeET"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:textSize="@dimen/_14sdp"
+        android:inputType="text"
+        />
+</com.google.android.material.textfield.TextInputLayout>
+    <com.google.android.material.textfield.TextInputLayout
+        android:layout_width="@dimen/_230sdp"
+        android:layout_height="@dimen/_55sdp"
+        android:layout_margin="@dimen/_15sdp"
+        app:boxCornerRadiusBottomEnd="50dp"
+        app:boxCornerRadiusBottomStart="50dp"
+        app:boxCornerRadiusTopEnd="50dp"
+        app:boxCornerRadiusTopStart="50dp"
+        android:hint="BRANCH DETAILS">
+        <EditText
+            android:id="@+id/branchDetails"
+            android:inputType="text"
+            android:textSize="@dimen/_14sdp"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:orientation="horizontal">
+        <Button
+            android:layout_height="@dimen/_50sdp"
+            android:layout_width="@dimen/_100sdp"
+            android:textSize="@dimen/_14sdp"
+            android:textStyle="bold"
+            android:id="@+id/cancelBranch"
+            android:layout_margin="20dp"
+            android:shadowRadius="1000"
+            android:text="CANCEL"
+            android:backgroundTint="@color/uicolor_dark"
+            app:cornerRadius="@dimen/_10sdp" />
+        <Button
+            android:id="@+id/addBranchCode"
+            app:cornerRadius="@dimen/_10sdp"
+            android:backgroundTint="@color/uicolor_dark"
+            android:layout_margin="20dp"
+            android:text="ADD"
+            android:layout_height="@dimen/_50sdp"
+            android:layout_width="@dimen/_100sdp"
+            android:textSize="@dimen/_14sdp"
+            android:textStyle="bold"
+            android:shadowRadius="1000"
+
+            />
+    </LinearLayout>
+</LinearLayout>

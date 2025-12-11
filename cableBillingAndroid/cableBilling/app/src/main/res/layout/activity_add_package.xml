@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_height="wrap_content"
+    android:layout_width="wrap_content"
+    android:gravity="center"
+    android:orientation="vertical"
+    tools:context=".admin.Add_Package_Activity">
+
+<ScrollView
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginLeft="@dimen/_10sdp"
+            android:gravity="center"
+            android:layout_marginRight="@dimen/_10sdp"
+            android:orientation="vertical" >
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="ADD PACKAGE"
+                android:textAlignment="center"
+                android:textStyle="bold"
+                android:textColor="@color/uicolor_dark"
+                android:textSize="@dimen/_30sdp"
+                android:layout_marginBottom="@dimen/_10sdp"
+                />
+        <GridLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:columnCount="2">
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PACKAGE ID"
+                android:textSize="@dimen/_14sdp"
+                />
+
+            <EditText
+                android:id="@+id/packageID"
+                android:layout_width="@dimen/_150sdp"
+                android:layout_height="@dimen/_50sdp"
+                android:layout_marginLeft="@dimen/_10sdp"
+                android:layout_marginBottom="@dimen/_5sdp"
+                android:background="@drawable/border_spinner"
+                android:importantForAutofill="no"
+                android:inputType="number"
+                android:gravity="center"
+                android:textColor="@color/lightBlack"
+                android:textSize="@dimen/_14sdp"
+                tools:ignore="SpeakableTextPresentCheck" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PACKAGE NAME"
+                android:textSize="@dimen/_14sdp"
+                />
+
+            <EditText
+                android:id="@+id/packageName"
+                android:layout_width="@dimen/_150sdp"
+                android:layout_height="@dimen/_50sdp"
+                android:layout_marginLeft="@dimen/_10sdp"
+                android:layout_marginBottom="@dimen/_5sdp"
+                android:background="@drawable/border_spinner"
+                android:inputType="text"
+                android:gravity="center"
+                android:textSize="@dimen/_14sdp"
+                tools:ignore="SpeakableTextPresentCheck" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PACKAGE CODE"
+                android:textSize="@dimen/_14sdp"
+                 />
+
+            <EditText
+                android:id="@+id/packageCode"
+                android:layout_width="@dimen/_150sdp"
+                android:layout_height="@dimen/_50sdp"
+                android:layout_marginLeft="@dimen/_10sdp"
+                android:layout_marginBottom="@dimen/_5sdp"
+                android:background="@drawable/border_spinner"
+                android:inputType="text"
+                android:gravity="center"
+                android:textSize="@dimen/_14sdp"
+                tools:ignore="SpeakableTextPresentCheck" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PACKAGE PRICE"
+                android:textSize="@dimen/_14sdp" />
+
+
+            <EditText
+                android:id="@+id/packagePrice"
+                android:layout_width="@dimen/_150sdp"
+                android:layout_height="@dimen/_50sdp"
+                android:layout_marginLeft="@dimen/_10sdp"
+                android:background="@drawable/border_spinner"
+                android:inputType="numberDecimal"
+                android:textSize="@dimen/_14sdp"
+                android:gravity="center"
+                tools:ignore="SpeakableTextPresentCheck" />
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="PACKAGE TYPE"
+                android:textSize="@dimen/_14sdp"
+              />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="@dimen/_150sdp"
+                android:layout_height="@dimen/_50sdp"
+                android:layout_marginLeft="@dimen/_10sdp"
+             >
+                <EditText
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:inputType="numberDecimal"
+                   />
+                <Spinner
+                    android:id="@+id/packageTypeSpinner"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:textSize="@dimen/_14sdp"
+                    android:gravity="center"
+                    android:background="@drawable/border_spinner"
+                    android:foreground="@drawable/baseline_arrow_drop_down_24"
+                    android:foregroundGravity="center|right" />
+            </com.google.android.material.textfield.TextInputLayout>
+        </GridLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="horizontal">
+                <Button
+                    android:layout_height="@dimen/_50sdp"
+                    android:layout_width="@dimen/_100sdp"
+                    android:textSize="@dimen/_14sdp"
+                    android:textStyle="bold"
+                    android:id="@+id/cancelPackage"
+                    android:layout_margin="20dp"
+                    android:shadowRadius="1000"
+                    android:text="CANCEL"
+                    app:cornerRadius="@dimen/_10sdp"
+                    android:backgroundTint="@color/uicolor_dark"
+                    />
+                <Button
+                    android:id="@+id/addPackage"
+                    app:cornerRadius="@dimen/_10sdp"
+                    android:backgroundTint="@color/uicolor_dark"
+                    android:layout_margin="20dp"
+                    android:text="ADD"
+                    android:layout_height="@dimen/_50sdp"
+                    android:layout_width="@dimen/_100sdp"
+                    android:textSize="@dimen/_14sdp"
+                    android:textStyle="bold"
+                    android:shadowRadius="1000"
+                    />
+            </LinearLayout>
+    </LinearLayout>
+</ScrollView>
+</LinearLayout>
